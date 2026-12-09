@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Texto Original / Layout Clássico — Portal da Legislação do Império</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="layout-classico">
+  <div class="classico-nav-strip no-print">
+    <div>
+      <a id="btn-back-modern" href="index.html">← Voltar ao Layout Moderno</a>
+      <span style="margin:0 8px;color:#9ca3af;">|</span>
+      <a href="index.html">Página Inicial (Império.gov.br)</a>
+    </div>
+    <div style="display:flex;align-items:center;gap:8px;">
+      <label for="classic-act-selector">Ato:</label>
+      <select id="classic-act-selector" style="padding:4px 8px;border:1px solid #cbd5e1;border-radius:4px;"></select>
+      <button type="button" class="ctrl-btn" onclick="window.print()">Imprimir</button>
+    </div>
+  </div>
+
+  <div class="classico-page">
+    <header class="classico-header-table">
+      <img
+        class="classico-brasao"
+        src="assets/brasao-imperio.svg"
+        onerror="this.onerror=null;this.src='https://upload.wikimedia.org/wikipedia/commons/8/84/Coat_of_arms_of_Brazil_%281853%E2%80%931889%29.svg';"
+        alt="Brasão de Armas do Império do Brasil"
+      >
+      <div class="classico-org-block">
+        <div class="classico-org-top">Presidência do Parlamento</div>
+        <div class="classico-org-mid">Secretaria de Estado dos Negócios</div>
+        <div class="classico-org-sub">Subsecretaria para Assuntos Jurídicos</div>
+      </div>
+      <div class="classico-header-spacer" aria-hidden="true"></div>
+    </header>
+
+    <main id="classic-act-container"></main>
+
+    <footer class="classico-footer-hierarchy">
+      Presidência do Parlamento · Secretaria de Estado dos Negócios · Subsecretaria para Assuntos Jurídicos
+    </footer>
+  </div>
+
+  <script src="data/atos.js"></script>
+  <script src="data/resenha.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
