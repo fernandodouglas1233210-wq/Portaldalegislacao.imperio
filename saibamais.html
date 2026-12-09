@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saiba mais — Portal da Legislação do Império</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar-brand">
+    <div class="container topbar-brand-inner">
+      <a class="brand-pill" href="index.html">
+        <span>Império.<span class="accent-green">gov</span>.<span class="accent-gold">br</span></span>
+      </a>
+      <span class="topbar-status">Legislação Oficial do Império do Brasil · 1952</span>
+    </div>
+  </div>
+
+  <div class="accessibility-bar">
+    <div class="container accessibility-inner">
+      <nav class="skip-links" aria-label="Atalhos de acessibilidade">
+        <a href="#saibamais-main">Ir para o conteúdo <kbd>1</kbd></a>
+        <a href="#rodape">Ir para o rodapé <kbd>4</kbd></a>
+      </nav>
+      <div class="access-actions">
+        <button type="button" data-toggle-contrast>Alto Contraste</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="portal-header">
+    <div class="container portal-header-inner">
+      <div class="portal-title-group">
+        <img
+          class="portal-brasao"
+          src="assets/brasao-imperio.svg"
+          onerror="this.onerror=null;this.src='https://upload.wikimedia.org/wikipedia/commons/8/84/Coat_of_arms_of_Brazil_%281853%E2%80%931889%29.svg';"
+          alt="Brasão de Armas do Império do Brasil"
+        >
+        <div>
+          <h1 class="portal-title">Portal da Legislação do Império</h1>
+          <p class="portal-hierarchy">Presidência do Parlamento · Secretaria de Estado dos Negócios · Subsecretaria para Assuntos Jurídicos</p>
+        </div>
+      </div>
+      <a class="btn-outline" href="index.html">Voltar à Página Inicial</a>
+    </div>
+  </header>
+
+  <main id="saibamais-main" class="container" style="padding:28px 20px 48px;max-width:920px;">
+    <h2 class="section-heading">Sobre o Portal da Legislação do Império (1952)</h2>
+    <p>O <strong>Império.gov.br — Portal da Legislação do Império</strong> reúne o ordenamento jurídico contínuo do Império do Brasil segundo a Constituição Política do Império do Brasil de 1952 e as funções parlamentares correspondentes.</p>
+
+    <h3 id="como-postar" style="color:#0c326f;">1. Como postar novas leis nos Layouts Moderno e Clássico</h3>
+    <ol>
+      <li><strong>Via pastas individuais (arquivos HTML próprios):</strong> duplique <code>postagens/moderno/_modelo-moderno.html</code> para criar a versão moderna da sua lei e duplique <code>postagens/classico/_modelo-classico.html</code> para criar a versão clássica estilo Planalto (sem VLibras). Depois, adicione a referência no array <code>atos</code> de <code>data/atos.js</code> preenchendo <code>urlModerno</code> e <code>urlClassico</code>.</li>
+      <li><strong>Via registro direto em <code>data/atos.js</code>:</strong> cole o texto integral no campo <code>texto</code> com <code>urlModerno: null</code> e <code>urlClassico: null</code>; o portal gera automaticamente o sumário de artigos e aplica as cores azul sublinhado, vermelho, preto e roxo escuro nos leitores <code>ato.html</code> e <code>classico.html</code>.</li>
+      <li><strong>Resenha Diária (Diário Oficial do Império):</strong> adicione as edições mensais e suas respectivas Seções (I, II ou III) diretamente em <code>data/resenha.js</code>.</li>
+    </ol>
+
+    <h3 id="faq" style="color:#0c326f;">2. Cores oficiais dos atos</h3>
+    <ul>
+      <li><strong>Título do ato:</strong> azul sublinhado.</li>
+      <li><strong>Ementa e avisos de publicação:</strong> vermelho.</li>
+      <li><strong>Corpo normativo (artigos, parágrafos, incisos):</strong> preto.</li>
+      <li><strong>Fecho de Chancelaria (Carta de lei, Para Vossa Majestade Imperial Ver, Transitou):</strong> roxo escuro.</li>
+    </ul>
+
+    <h3 id="acessibilidade" style="color:#0c326f;">3. Acessibilidade e VLibras</h3>
+    <p>As páginas do Layout Moderno possuem atalhos numéricos, Alto Contraste, ajuste de fonte (<code>A+</code> / <code>A−</code>) e tradução em Libras pelo VLibras. O Layout Clássico / Texto Original preserva a visualização tradicional em fundo branco sem o widget VLibras.</p>
+
+    <h3 id="mapa" style="color:#0c326f;">4. Mapa rápido</h3>
+    <ul>
+      <li><a href="index.html">Página Inicial</a></li>
+      <li><a href="diario-oficial.html">Resenha Diária — Diário Oficial do Império</a></li>
+      <li><a href="postagens/moderno/_modelo-moderno.html">Modelo de Postagem — Layout Moderno</a></li>
+      <li><a href="postagens/classico/_modelo-classico.html">Modelo de Postagem — Layout Clássico</a></li>
+    </ul>
+  </main>
+
+  <footer id="rodape" class="portal-footer">
+    <div class="container">
+      <div class="footer-hierarchy">
+        <strong>Presidência do Parlamento</strong>
+        <div>Secretaria de Estado dos Negócios · Subsecretaria para Assuntos Jurídicos</div>
+        <div>Palácio Imperial — Capital do Rio de Janeiro</div>
+      </div>
+      <div class="footer-copy">© 1952 Império do Brasil · Império.gov.br · Todos os direitos reservados</div>
+    </div>
+  </footer>
+
+  <script src="data/atos.js"></script>
+  <script src="data/resenha.js"></script>
+  <script src="js/app.js"></script>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+</body>
+</html>
